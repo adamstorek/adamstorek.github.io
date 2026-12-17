@@ -5,246 +5,22 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Adam Štorek - Academic Profile</title>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: 'Inter', sans-serif;
-        }
-
-        body {
-            max-width: 56rem;
-            margin: 2rem auto;
-            padding: 0 1rem;
-            color: #1a1a1a;
-        }
-
-        .header {
-            display: flex;
-            gap: 2rem;
-            margin-bottom: 3rem;
-        }
-
-        .profile-img {
-            width: 15rem;
-            height: 15rem;
-            object-fit: cover;
-            border-radius: 0.5rem;
-        }
-
-        .header-content h1 {
-            font-size: 2.25rem;
-            font-weight: 700;
-            margin-bottom: 0.5rem;
-        }
-
-        .title {
-            font-size: 1.125rem;
-            color: #666;
-            margin-bottom: 1rem;
-        }
-
-        section {
-            margin-bottom: 3rem;
-        }
-
-        h2 {
-            font-size: 1.5rem;
-            font-weight: 700;
-            margin-bottom: 1rem;
-            display: flex;
-            align-items: center;
-            gap: 0.5rem;
-        }
-
-        .publication {
-            background: #f9fafb;
-            padding: 1rem;
-            border-radius: 0.5rem;
-            margin-bottom: 1rem;
-        }
-
-        .conference {
-            color: #4b5563;
-            font-weight: 500;
-        }
-
-        .publication p {
-            margin-bottom: 0.5rem;
-        }
-
-        .author-name {
-            font-weight: 500;
-        }
-
-        .awards li {
-            margin-bottom: 0.5rem;
-            color: #374151;
-            list-style: none;
-        }
-
-        .skills p {
-            margin-bottom: 0.5rem;
-        }
-
-        .skills strong {
-            font-weight: 500;
-        }
-
-        @media (max-width: 768px) {
-            .header {
-                flex-direction: column;
-                align-items: center;
-            }
-
-            .header-content {
-                width: 100%;
-            }
-
-            .header-content h1,
-            .header-content .title,
-            .header-content .contact-links {
-                text-align: center;
-            }
-
-            .contact-links {
-                justify-content: center;
-            }
-        }
-
-        .education-section h2 {
-            margin-bottom: 1.5rem;
-        }
-
-        .institution-header {
-            font-weight: 600;
-            font-size: 1.25rem;
-            margin-bottom: 1rem;
-            margin-top: 1.5rem;
-            color: #111827;
-        }
-
-        .logo-container {
-            width: 60px;
-            height: 60px;
-        }
-
-        .logo-container img {
-            width: 100%;
-            height: 100%;
-            object-fit: contain;
-            padding: 4px;
-        }
-
-        .experience-item, .education-item {
-            display: flex;
-            gap: 16px;
-            max-width: 1000px;
-            padding: 20px 0;
-        }
-
-        .experience-content, .education-content {
-            flex: 1;
-            min-width: 0;
-        }
-
-        .company-name, .degree-name {
-            font-weight: 600;
-            font-size: 1.1rem;
-            margin-bottom: 0.25rem;
-        }
-
-        .role, .degree-details {
-            color: #4b5563;
-            font-weight: 500;
-            margin-bottom: 0.5rem;
-        }
-
-        .experience-date, .education-date, .location {
-            color: #4b5563;
-            text-align: right;
-            font-size: 0.9rem;
-            flex-shrink: 0;
-            margin-left: 16px;
-            white-space: nowrap;
-        }
-
-        .achievements li {
-            margin-bottom: 0.5rem;
-            line-height: 1.5;
-            color: #374151;
-        }
-
-        .awards-list {
-            list-style: none;
-            padding-left: 1.25rem;
-        }
-
-        .awards-list li {
-            position: relative;
-            margin-bottom: 0.75rem;
-            line-height: 1.5;
-            color: #374151;
-        }
-
-        .awards-list li::before {
-            content: "•";
-            position: absolute;
-            left: -1.25rem;
-            color: #4b5563;
-        }
-
-        .contact-links {
-            display: flex;
-            gap: 1.5rem;
-            margin-top: 1rem;
-        }
-
-        .contact-links a {
-            display: flex;
-            align-items: center;
-            gap: 0.5rem;
-            text-decoration: none;
-            color: inherit;
-        }
-
-        .contact-links a:hover {
-            color: #4b5563;
-        }
-
-        .contact-links .icon {
-            width: 1.2em;
-            height: 1.2em;
-        }
-
-        .header-section {
-            display: flex;
-            justify-content: space-between;
-            align-items: flex-start;
-            margin-bottom: 4px;
-        }
-
-        .company-info, .degree-info {
-            flex: 1;
-            min-width: 0;
-        }
-    </style>
+    <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-    <div class="header">
-        <img src="assets/img/profile.jpg" alt="Adam Štorek" class="profile-img">
-        <div class="header-content">
+    <header>
+        <img src="assets/img/profile.jpg" alt="Adam Štorek" class="profile-img" width="765" height="765">
+        <div>
             <h1>Adam Štorek</h1>
             <p class="title">PhD Candidate in Computer Science at Columbia University</p>
             <p>
-            I am a fourth-year PhD student advised by <a href="https://sumanj.info" target="_blank">Professor Suman Jana</a>. My research advances the robustness and interpretability of code generation models. My recent work examines how these models generate code under adversarial conditions, comprehend long-context code, and exhibit distinct strengths that enable interpretable routing. My goal is to make code AI systems performant and trustworthy for real-world use.
+                I am a fourth-year PhD student advised by <a href="https://sumanj.info" target="_blank">Professor Suman Jana</a>. My research advances the robustness and interpretability of code generation models. My recent work examines how these models generate code under adversarial conditions, comprehend long-context code, and exhibit distinct strengths that enable interpretable routing. My goal is to make code AI systems performant and trustworthy for real-world use.
             </p>
 
             <div class="contact-links">
                 <a id="email-link" href="#">
                     ✉️
-                    <span id="email-display">Email</span>
+                    <span>Email</span>
                 </a>
                 <a href="https://scholar.google.com/citations?user=jvsSAgkAAAAJ">
                     📚
@@ -260,389 +36,244 @@
                 </a>
             </div>
         </div>
-    </div>
+    </header>
 
-    <section class="education-section">
-        <h2>
-            🎓 Education
-        </h2>
+    <main>
+        <section class="education-section">
+            <h2><span aria-hidden="true">🎓</span> Education</h2>
 
-        <div>
-            <h3 class="institution-header">Columbia University</h3>
-            
-            <div class="education-item">
-                <div class="logo-container">
-                    <img src="assets/img/columbia.jpg" alt="Columbia University logo">
-                </div>
-                <div class="education-content">
-                    <div class="header-section">
-                        <div class="degree-info">
-                            <div class="degree-name">PhD in Computer Science</div>
-                            <div class="degree-details">Advised by Professor Suman Jana</div>
-                        </div>
-                        <div>
-                            <div class="location">New York, NY</div>
-                            <div class="experience-date">Expected December 2026</div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+            <div>
+                <h3 class="institution-header">Columbia University</h3>
 
-            <div class="education-item">
-                <div class="logo-container">
-                    <img src="assets/img/columbia.jpg" alt="Columbia University logo">
-                </div>
-                <div class="education-content">
-                    <div class="header-section">
-                        <div class="degree-info">
-                            <div class="degree-name">MS in Computer Science</div>
-                            <div class="degree-details">Security track</div>
-                        </div>
-                        <div>
-                            <div class="location">New York, NY</div>
-                            <div class="experience-date">December 2022</div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="education-item">
-                <div class="logo-container">
-                    <img src="assets/img/columbia.jpg" alt="Columbia University logo">
-                </div>
-                <div class="education-content">
-                    <div class="header-section">
-                        <div class="degree-info">
-                            <div class="degree-name">BA in Computer Science</div>
-                            <div class="degree-details">Intelligent Systems track, Magna Cum Laude, Phi Beta Kappa</div>
-                        </div>
-                        <div>
-                            <div class="location">New York, NY</div>
-                            <div class="experience-date">December 2021</div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div>
-            <h3 class="institution-header">Sciences Po</h3>
-            <div class="education-item">
-                <div class="logo-container">
-                    <img src="assets/img/sciencespo.jpg" alt="Sciences Po logo">
-                </div>
-                <div class="education-content">
-                    <div class="header-section">
-                        <div class="degree-info">
-                            <div class="degree-name">BA in Economics and Sociology</div>
-                            <div class="degree-details">Mention Cum Laude (Top 10% of the class)</div>
-                        </div>
-                        <div>
-                            <div class="location">Paris, France</div>
-                            <div class="experience-date">December 2021</div>
-                        </div>
-                    </div> 
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section>
-        <h2>
-            💼
-            Professional Experience
-        </h2>
-        <div class="experience-item">
-            <div class="logo-container">
-                <img src="assets/img/amazon.jpg" alt="Amazon logo">
-            </div>
-            <div class="experience-content">
-                <div class="header-section">
-                    <div class="company-info">
-                        <div class="company-name">Amazon</div>
-                        <div class="role">Applied Science Intern @ AWS Fundamental AI Research</div>
-                    </div>
+                <div class="entry">
+                    <img src="assets/img/columbia.jpg" alt="">
                     <div>
-                        <div class="location">New York, NY</div>
-                        <div class="experience-date">Summer 2026</div>
+                        <p class="entry-title">PhD in Computer Science</p>
+                        <p class="role">Advised by Professor Suman Jana</p>
                     </div>
+                    <p class="entry-meta">New York, NY<br>Expected December 2026</p>
                 </div>
-            </div>
-        </div>
 
-        <div class="experience-item">
-            <div class="logo-container">
-                <img src="assets/img/oracle.jpg" alt="Oracle logo">
-            </div>
-            <div class="experience-content">
-                <div class="header-section">
-                    <div class="company-info">
-                        <div class="company-name">Oracle</div>
-                        <div class="role">GenAI PhD Research Intern @ Oracle Cloud Infrastructure</div>
-                    </div>
+                <div class="entry">
+                    <img src="assets/img/columbia.jpg" alt="">
                     <div>
-                        <div class="location">Redwood City, CA</div>
-                        <div class="experience-date">Summer & Fall 2025</div>
+                        <p class="entry-title">MS in Computer Science</p>
+                        <p class="role">Security track</p>
                     </div>
+                    <p class="entry-meta">New York, NY<br>December 2022</p>
                 </div>
-                <ul class="achievements">
+
+                <div class="entry">
+                    <img src="assets/img/columbia.jpg" alt="">
+                    <div>
+                        <p class="entry-title">BA in Computer Science</p>
+                        <p class="role">Intelligent Systems track, Magna Cum Laude, Phi Beta Kappa</p>
+                    </div>
+                    <p class="entry-meta">New York, NY<br>December 2021</p>
+                </div>
+            </div>
+
+            <div>
+                <h3 class="institution-header">Sciences Po</h3>
+                <div class="entry">
+                    <img src="assets/img/sciencespo.jpg" alt="">
+                    <div>
+                        <p class="entry-title">BA in Economics and Sociology</p>
+                        <p class="role">Mention Cum Laude (Top 10% of the class)</p>
+                    </div>
+                    <p class="entry-meta">Paris, France<br>December 2021</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2><span aria-hidden="true">💼</span> Professional Experience</h2>
+            <div class="entry">
+                <img src="assets/img/amazon.jpg" alt="">
+                <div>
+                    <p class="entry-title">Amazon</p>
+                    <p class="role">Applied Science Intern @ AWS Fundamental AI Research</p>
+                </div>
+                <p class="entry-meta">New York, NY<br>Summer 2026</p>
+            </div>
+
+            <div class="entry">
+                <img src="assets/img/oracle.jpg" alt="">
+                <div>
+                    <p class="entry-title">Oracle</p>
+                    <p class="role">GenAI PhD Research Intern @ Oracle Cloud Infrastructure</p>
+                </div>
+                <p class="entry-meta">Redwood City, CA<br>Summer & Fall 2025</p>
+                <ul>
                     <li>Developed Routesplain, the first interpretable and intervenable LLM router for software-related tasks. Work conducted under <a href="https://www.cis.upenn.edu/~danroth/" target="_blank">Dan Roth</a>; paper under review, patent pending.</li>
                 </ul>
             </div>
-        </div>
 
-        <div class="experience-item">
-            <div class="logo-container">
-                <img src="assets/img/mandiant.jpg" alt="Mandiant logo">
-            </div>
-            <div class="experience-content">
-                <div class="header-section">
-                    <div class="company-info">
-                        <div class="company-name">Mandiant (now Google)</div>
-                        <div class="role">Intern, Reverse Engineering & Malware Analysis @ FLARE</div>
-                    </div>
-                    <div>
-                        <div class="location">Reston, VA</div>
-                        <div class="experience-date">Summer 2022</div>
-                    </div>
+            <div class="entry">
+                <img src="assets/img/mandiant.jpg" alt="">
+                <div>
+                    <p class="entry-title">Mandiant (now Google)</p>
+                    <p class="role">Intern, Reverse Engineering & Malware Analysis @ FLARE</p>
                 </div>
-                <ul class="achievements">
+                <p class="entry-meta">Reston, VA<br>Summer 2022</p>
+                <ul>
                     <li>Reverse-engineered C/C++ and PowerShell malware to support Mandiant's incident responders.</li>
                     <li>Led development of CAPA-scripts, an open-source malware analysis automation tool for identifying malicious capabilities in C#/.NET and Python scripts.</li>
                 </ul>
             </div>
-        </div>
 
-        <div class="experience-item">
-            <div class="logo-container">
-                <img src="assets/img/moderna.jpg" alt="Moderna logo">
-            </div>
-            <div class="experience-content">
-                <div class="header-section">
-                    <div class="company-info">
-                        <div class="company-name">Moderna</div>
-                        <div class="role">Intern, Data Science & AI</div>
-                    </div>
-                    <div>
-                        <div class="location">Cambridge, MA</div>
-                        <div class="experience-date">Summer 2020</div>
-                    </div>
+            <div class="entry">
+                <img src="assets/img/moderna.jpg" alt="">
+                <div>
+                    <p class="entry-title">Moderna</p>
+                    <p class="role">Intern, Data Science & AI</p>
                 </div>
-                <ul class="achievements">
+                <p class="entry-meta">Cambridge, MA<br>Summer 2020</p>
+                <ul>
                     <li>Developed a Bayesian network model for clinical trial enrollment and completion, doubling predictive accuracy over the existing model (WAIC and LOOCV metrics).</li>
                     <li>Built a Python geospatial visualization tool using US Census data to optimize Covid-19 vaccine trial site placement. Presented to the White House and deployed to Moderna's Clinical Dashboard.</li>
                 </ul>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <section>
-        <h2>
-            📄
-            Publications
-        </h2>
-        <div class="publication">
-            <p>
-                <span class="conference">ICLR 2027</span> · GIF: Locally Sound Geometric Information Flow Control for LLMs [<a href="https://openreview.net/forum?id=U35Pbk4zpJ" target="_blank">paper</a>]
-            </p>
-            <p>
-                 <span class="author-name">Adam Štorek</span>, Nikolaus Holzer, Zhuo Zhang, Suman Jana
-            </p>
-        </div>
-        <div class="publication">
-            <p>
-                <span class="conference">COLM 2026</span> · Routesplain: Towards Faithful and Intervenable Routing for Software-related Tasks [<a href="https://arxiv.org/abs/2511.09373" target="_blank">paper</a>]
-            </p>
-            <p>
-                 <span class="author-name">Adam Štorek</span>, Vikas Upadhyay, Marianne Menglin Liu, Daniel W. Peterson, Anshul Mittal, Sujeeth Bharadwaj, Fahad Shah, Dan Roth
-            </p>
-        </div>
-        <div class="publication">
-            <p>
-                <span class="conference">ACL 2026 (Oral)</span> · Sense and Sensitivity: Examining the Influence of Semantic Recall on Long Context Code Understanding [<a href="https://aclanthology.org/2026.acl-long.19" target="_blank">paper</a>] [<a href="https://github.com/adamstorek/long-context-code-understanding" target="_blank">code</a>]
-            </p>
-            <p>
-                 <span class="author-name">Adam Štorek</span>, Mukur Gupta, Samira Hajizadeh, Prashast Srivastava, Suman Jana
-            </p>
-        </div>
-        <div class="publication">
-            <p>
-                <span class="conference">ACL 2026 (Oral)</span> · XOXO: Stealthy Cross-Origin Context Poisoning Attacks against AI Coding Assistants [<a href="https://aclanthology.org/2026.acl-long.521" target="_blank">paper</a>] [<a href="https://github.com/adamstorek/cross-origin-context-poisoning" target="_blank">code</a>]
-            </p>
-            <p>
-                <span class="author-name">Adam Štorek</span>, Mukur Gupta, Noopur Bhatt, Aditya Gupta, Janie Kim, Prashast Srivastava, Suman Jana
-            </p>
-        </div>
-        <div class="publication">
-            <p>
-                <span class="conference">CCS 2024</span> · FOX: Coverage-guided Fuzzing as Online Stochastic Control [<a href="https://arxiv.org/abs/2406.04517" target="_blank">paper</a>] [<a href="https://github.com/FOX-Fuzz/FOX" target="_blank">code</a>]
-            </p>
-            <p>
-                Dongdong She*, <span class="author-name">Adam Storek*</span>, Yuchong Xie, Seoyoung Kweon, Prashast Srivastava, Suman Jana
-            </p>
-        </div>
-        <div class="publication">
-            <p>
-                <span class="conference">ACL 2023</span> · Unsupervised Selective Rationalization with Noise Injection [<a href="https://aclanthology.org/2023.acl-long.707/" target="_blank">paper</a>] [<a href="https://github.com/adamstorek/noise_injection" target="_blank">code</a>]
-            </p>
-            <p>
-                <span class="author-name">Adam Storek</span>, Melanie Subbiah, Kathleen McKeown
-            </p>
-        </div>
-    </section>
+        <section>
+            <h2><span aria-hidden="true">📄</span> Publications</h2>
+            <div class="publication">
+                <p>
+                    <span class="conference">ICLR 2027</span> · GIF: Locally Sound Geometric Information Flow Control for LLMs [<a href="https://openreview.net/forum?id=U35Pbk4zpJ" target="_blank">paper</a>]
+                </p>
+                <p>
+                    <span class="author-name">Adam Štorek</span>, Nikolaus Holzer, Zhuo Zhang, Suman Jana
+                </p>
+            </div>
+            <div class="publication">
+                <p>
+                    <span class="conference">COLM 2026</span> · Routesplain: Towards Faithful and Intervenable Routing for Software-related Tasks [<a href="https://arxiv.org/abs/2511.09373" target="_blank">paper</a>]
+                </p>
+                <p>
+                    <span class="author-name">Adam Štorek</span>, Vikas Upadhyay, Marianne Menglin Liu, Daniel W. Peterson, Anshul Mittal, Sujeeth Bharadwaj, Fahad Shah, Dan Roth
+                </p>
+            </div>
+            <div class="publication">
+                <p>
+                    <span class="conference">ACL 2026 (Oral)</span> · Sense and Sensitivity: Examining the Influence of Semantic Recall on Long Context Code Understanding [<a href="https://aclanthology.org/2026.acl-long.19" target="_blank">paper</a>] [<a href="https://github.com/adamstorek/long-context-code-understanding" target="_blank">code</a>]
+                </p>
+                <p>
+                    <span class="author-name">Adam Štorek</span>, Mukur Gupta, Samira Hajizadeh, Prashast Srivastava, Suman Jana
+                </p>
+            </div>
+            <div class="publication">
+                <p>
+                    <span class="conference">ACL 2026 (Oral)</span> · XOXO: Stealthy Cross-Origin Context Poisoning Attacks against AI Coding Assistants [<a href="https://aclanthology.org/2026.acl-long.521" target="_blank">paper</a>] [<a href="https://github.com/adamstorek/cross-origin-context-poisoning" target="_blank">code</a>]
+                </p>
+                <p>
+                    <span class="author-name">Adam Štorek</span>, Mukur Gupta, Noopur Bhatt, Aditya Gupta, Janie Kim, Prashast Srivastava, Suman Jana
+                </p>
+            </div>
+            <div class="publication">
+                <p>
+                    <span class="conference">CCS 2024</span> · FOX: Coverage-guided Fuzzing as Online Stochastic Control [<a href="https://arxiv.org/abs/2406.04517" target="_blank">paper</a>] [<a href="https://github.com/FOX-Fuzz/FOX" target="_blank">code</a>]
+                </p>
+                <p>
+                    Dongdong She*, <span class="author-name">Adam Storek*</span>, Yuchong Xie, Seoyoung Kweon, Prashast Srivastava, Suman Jana
+                </p>
+            </div>
+            <div class="publication">
+                <p>
+                    <span class="conference">ACL 2023</span> · Unsupervised Selective Rationalization with Noise Injection [<a href="https://aclanthology.org/2023.acl-long.707/" target="_blank">paper</a>] [<a href="https://github.com/adamstorek/noise_injection" target="_blank">code</a>]
+                </p>
+                <p>
+                    <span class="author-name">Adam Storek</span>, Melanie Subbiah, Kathleen McKeown
+                </p>
+            </div>
+        </section>
 
-    <section>
-        <h2>
-            🏆
-            Awards
-        </h2>
-        <ul class="awards-list">
-            <li>Amazon Nova AI Challenge: Trusted AI Sponsorship: $150k/month for AWS, $250k grant (2024-2025)</li>
-            <li>CCS Travel Grant (2024)</li>
-            <li>Black Hat Student Scholarship (2023)</li>
-            <li>Vidda Foundation Merit Scholarship (2021-2022)</li>
-            <li>William Strong Merit Scholarship (2020-2021)</li>
-        </ul>
-    </section>
+        <section>
+            <h2><span aria-hidden="true">🏆</span> Awards</h2>
+            <ul class="awards-list">
+                <li>Amazon Nova AI Challenge: Trusted AI Sponsorship: $150k/month for AWS, $250k grant (2024-2025)</li>
+                <li>CCS Travel Grant (2024)</li>
+                <li>Black Hat Student Scholarship (2023)</li>
+                <li>Vidda Foundation Merit Scholarship (2021-2022)</li>
+                <li>William Strong Merit Scholarship (2020-2021)</li>
+            </ul>
+        </section>
 
-    <section class="section">
-        <h2>
-            🔬
-            Academic Service
-        </h2>
-        <div class="service-item">
-            <div class="experience-content">
-                <div class="company-name">
-                    Conference Reviewer
-                </div>
-                <div class="role">
-                    ICLR 2027, NeurIPS D&amp;E 2026, EMNLP 2022
-                </div>
-            </div>
-        </div>
-    </section>
-    
-    <section class="section">
-        <h2>
-            📊
-            Teaching
-        </h2>
-        <div class="experience-item">
-            <div class="logo-container">
-                <img src="assets/img/columbia.jpg" alt="Columbia University logo">
-            </div>
-            <div class="experience-content">
-                <div class="header-section">
-                    <div class="company-info">
-                        <div class="company-name">Columbia University</div>
-                        <div class="role">Teaching Assistant for Malware Analysis & Reverse Engineering</div>
-                    </div>
-                    <div>
-                        <div class="location">New York, NY</div>
-                        <div class="experience-date">Fall 2025</div>
-                    </div>
-                </div>
-            </div>
-        </div>
+        <section>
+            <h2><span aria-hidden="true">🔬</span> Academic Service</h2>
+            <p class="entry-title">Conference Reviewer</p>
+            <p class="role">ICLR 2027, NeurIPS D&amp;E 2026, EMNLP 2022</p>
+        </section>
 
-        <div class="experience-item">
-            <div class="logo-container">
-                <img src="assets/img/columbia.jpg" alt="Columbia University logo">
-            </div>
-            <div class="experience-content">
-                <div class="header-section">
-                    <div class="company-info">
-                        <div class="company-name">Columbia University</div>
-                        <div class="role">Head Teaching Assistant for Security I</div>
-                    </div>
-                    <div>
-                        <div class="location">New York, NY</div>
-                        <div class="experience-date">Fall 2024</div>
-                    </div>
+        <section>
+            <h2><span aria-hidden="true">📊</span> Teaching</h2>
+            <div class="entry">
+                <img src="assets/img/columbia.jpg" alt="">
+                <div>
+                    <p class="entry-title">Columbia University</p>
+                    <p class="role">Teaching Assistant for Malware Analysis & Reverse Engineering</p>
                 </div>
+                <p class="entry-meta">New York, NY<br>Fall 2025</p>
             </div>
-        </div>
-    
-        <div class="experience-item">
-            <div class="logo-container">
-                <img src="assets/img/columbia.jpg" alt="Columbia University logo">
-            </div>
-            <div class="experience-content">
-                <div class="header-section">
-                    <div class="company-info">
-                        <div class="company-name">Columbia University</div>
-                        <div class="role">Course Developer with <a href="https://www.linkedin.com/in/mikesiko" target="_blank">Mike Sikorski</a></div>
-                    </div>
-                    <div>
-                        <div class="location">New York, NY</div>
-                        <div class="experience-date">Summer 2023</div>
-                    </div>
+
+            <div class="entry">
+                <img src="assets/img/columbia.jpg" alt="">
+                <div>
+                    <p class="entry-title">Columbia University</p>
+                    <p class="role">Head Teaching Assistant for Security I</p>
                 </div>
+                <p class="entry-meta">New York, NY<br>Fall 2024</p>
+            </div>
+
+            <div class="entry">
+                <img src="assets/img/columbia.jpg" alt="">
+                <div>
+                    <p class="entry-title">Columbia University</p>
+                    <p class="role">Course Developer with <a href="https://www.linkedin.com/in/mikesiko" target="_blank">Mike Sikorski</a></p>
+                </div>
+                <p class="entry-meta">New York, NY<br>Summer 2023</p>
                 <ul>
                     <li>Developed hands-on labs analyzing notable malware (WannaCry, Sony/Destover) for the Malware Analysis & Reverse Engineering class curriculum taught at Columbia University and BlackHat.</li>
                 </ul>
             </div>
-        </div>
-    
-        <div class="experience-item">
-            <div class="logo-container">
-                <img src="assets/img/columbia.jpg" alt="Columbia University logo">
-            </div>
-            <div class="experience-content">
-                <div class="header-section">
-                    <div class="company-info">
-                        <div class="company-name">Columbia University</div>
-                        <div class="role">Head Teaching Assistant for Computer Vision I</div>
-                    </div>
-                    <div>
-                        <div class="location">New York, NY</div>
-                        <div class="experience-date">Fall 2021</div>
-                    </div>
+
+            <div class="entry">
+                <img src="assets/img/columbia.jpg" alt="">
+                <div>
+                    <p class="entry-title">Columbia University</p>
+                    <p class="role">Head Teaching Assistant for Computer Vision I</p>
                 </div>
+                <p class="entry-meta">New York, NY<br>Fall 2021</p>
             </div>
-        </div>
-    
-        <div class="experience-item">
-            <div class="logo-container">
-                <img src="assets/img/columbia.jpg" alt="Columbia University logo">
-            </div>
-            <div class="experience-content">
-                <div class="header-section">
-                    <div class="company-info">
-                        <div class="company-name">Columbia University</div>
-                        <div class="role">Course Developer with <a href="https://www.cs.columbia.edu/~nayar/" target="_blank">Professor Shree Nayar</a></div>
-                    </div>
-                    <div>
-                        <div class="location">New York, NY</div>
-                        <div class="experience-date">Summer 2021</div>
-                    </div>
+
+            <div class="entry">
+                <img src="assets/img/columbia.jpg" alt="">
+                <div>
+                    <p class="entry-title">Columbia University</p>
+                    <p class="role">Course Developer with <a href="https://www.cs.columbia.edu/~nayar/" target="_blank">Professor Shree Nayar</a></p>
                 </div>
+                <p class="entry-meta">New York, NY<br>Summer 2021</p>
                 <ul>
                     <li>Developed content for the <a href="https://www.coursera.org/specializations/firstprinciplesofcomputervision" target="_blank">First Principles of Computer Vision Specialization</a> on Coursera.</li>
                 </ul>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <section class="skills">
-        <h2>
-            🛠️
-            Technical Skills
-        </h2>
-        <p><strong>Languages:</strong> Python, MATLAB, C/C++, Java, Go, Rust, x86, x64</p>
-        <p><strong>Skills:</strong> Cloud Compute (AWS, GCP, Azure), Linux, PyTorch, transformers, vLLM, Pyro, IDA Pro, Ghidra, LLVM</p>
-    </section>
+        <section class="skills">
+            <h2><span aria-hidden="true">🛠️</span> Technical Skills</h2>
+            <p><strong>Languages:</strong> Python, MATLAB, C/C++, Java, Go, Rust, x86, x64</p>
+            <p><strong>Skills:</strong> Cloud Compute (AWS, GCP, Azure), Linux, PyTorch, transformers, vLLM, Pyro, IDA Pro, Ghidra, LLVM</p>
+        </section>
+
+    </main>
 
     <script>
-        function displayObfuscatedEmail() {
-            const email = String.fromCharCode(97,115,116,111,114,101,107) + 
-                String.fromCharCode(64) + 
-                String.fromCharCode(99,115,46,99,111,108,117,109,98,105,97,46,101,100,117);
-            document.getElementById('email-link').href = 'mailto:' + email;
-        }
-        document.addEventListener('DOMContentLoaded', function() {
-            displayObfuscatedEmail();
-        });
+        // Keep the address out of the page's plain text.
+        const email = String.fromCharCode(
+            97, 115, 116, 111, 114, 101, 107, 64,
+            99, 115, 46, 99, 111, 108, 117, 109, 98, 105, 97, 46, 101, 100, 117
+        );
+        document.getElementById('email-link').href = 'mailto:' + email;
     </script>
 </body>
 </html>
